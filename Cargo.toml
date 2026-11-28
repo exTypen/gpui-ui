@@ -1,0 +1,19 @@
+[package]
+name = "gpui-ui"
+version = "0.1.0"
+edition = "2024"
+description = "A GPUI UI kit for macOS apps: theme, primitives, overlays, spaces sidebar, ⌘K switcher, tab bar."
+license = "MIT"
+
+[lib]
+name = "gpui_ui"
+
+[dependencies]
+gpui-kit = "0.10.0"
+
+[dev-dependencies]
+gpui-kit = { version = "0.10.0", features = ["test-support"] }
+
+# Dependencies build optimized even in dev.
+[profile.dev.package."*"]
+opt-level = 2
